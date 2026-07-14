@@ -2,10 +2,12 @@
   "permissions": {
     "defaultMode": "auto"
   },
-  "model": "opus",
+  "model": "fable",
   "viewMode": "verbose",
-  "effortLevel": "xhigh",
+  "effortLevel": "high",
+  "tui": "fullscreen",
   "showThinkingSummaries": true,
-  "agentPushNotifEnabled": true,
-  "tui": "fullscreen"
+  "theme": "dark",
+  "remoteControlAtStartup": true,
+  "agentPushNotifEnabled": true
 }
