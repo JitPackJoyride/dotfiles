@@ -3,12 +3,16 @@ experimental = true # bootstrap + dotfiles are experimental
 lockfile = true
 dotfiles.root = "~/.dotfiles"
 dotfiles.default_mode = "symlink"
+tool_update.global_auto = true # upgrade global tools on launch, every check_duration (24h)
+
+[settings.self_update]
+auto = true
 
 [tools]
 # runtimes
 go = "latest"
 node = "26"
-python = "3.14"
+python = "3.15"
 java = "lts"
 deno = "latest"
 rust = "stable"
@@ -27,9 +31,12 @@ starship = "latest"
 pnpm = "latest"
 usage = "latest"
 awscli = "latest"
+"pipx:huggingface_hub" = "latest"  # hf CLI
 uv = "latest"          # used by the uvi fish function
-claude-code = "latest" # aqua:anthropics/claude-code standalone
+claude-code = "latest"
 "npm:hunkdiff" = "latest"
+codex = "latest"
+"npm:mcp-remote" = "0.15.2"
 
 [shell_alias]
 lg = "lazygit"

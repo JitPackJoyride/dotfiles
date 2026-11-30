@@ -15,9 +15,6 @@ if status is-interactive
     fzf --fish | source
 end
 
-# 1Password shell plugins
-source ~/.config/op/plugins.sh
-
 # orbstack
 source ~/.orbstack/shell/init2.fish 2>/dev/null || :
 
