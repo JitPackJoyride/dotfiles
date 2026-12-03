@@ -37,6 +37,7 @@ claude-code = "latest"
 "npm:hunkdiff" = "latest"
 codex = "latest"
 "npm:mcp-remote" = "0.15.2"
+"aqua:1password/cli" = "latest" # op CLI
 
 [shell_alias]
 lg = "lazygit"
@@ -77,6 +78,7 @@ mi = "mise run"
 run = "brew install --cask font-fira-code-nerd-font font-jetbrains-mono-nerd-font font-monaspace"
 
 [dotfiles]
+"~/.config/mise/config.toml" = "mise.toml" # this file is the global mise config
 "~/.gitconfig" = "home/.gitconfig"
 "~/.config/git/ignore" = "home/.config/git/ignore"
 "~/.config/gh/config.yml" = "home/.config/gh/config.yml"
