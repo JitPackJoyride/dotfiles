@@ -1,7 +1,7 @@
 [user]
 	email = ajit@sonder.fyi
 	name = JitPackJoyride
-	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEocNuMnUZfuDKrwnvJq91PLjvVCv756maYbpMcg8lPV
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOErLZ1c6J4gxlk65G1hqFKyVNyVZB1VleHPItTkX7CJ
 [init]
 	defaultBranch = main
 [pull]
