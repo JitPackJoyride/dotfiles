@@ -25,5 +25,9 @@
   "showThinkingSummaries": true,
   "theme": "dark",
   "remoteControlAtStartup": true,
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "attribution": {
+    "pr": "",
+    "commit": ""
+  }
 }

@@ -4,6 +4,7 @@ lockfile = true
 dotfiles.root = "~/.dotfiles"
 dotfiles.default_mode = "symlink"
 tool_update.global_auto = true # upgrade global tools on launch, every check_duration (24h)
+npm.package_manager = "pnpm" # skip mise's embedded aube installer and its per-tool lockfiles
 
 [settings.self_update]
 auto = true
@@ -36,7 +37,7 @@ uv = "latest"          # used by the uvi fish function
 claude-code = "latest"
 "npm:hunkdiff" = "latest"
 codex = "latest"
-"npm:mcp-remote" = "0.15.2"
+"npm:mcp-remote" = "0.17.2"
 "aqua:1password/cli" = "latest" # op CLI
 
 [shell_alias]
@@ -80,6 +81,7 @@ run = "brew install --cask font-fira-code-nerd-font font-jetbrains-mono-nerd-fon
 [dotfiles]
 "~/.config/mise/config.toml" = "mise.toml" # this file is the global mise config
 "~/.gitconfig" = "home/.gitconfig"
+"~/.ssh/config" = "home/.ssh/config"
 "~/.config/git/ignore" = "home/.config/git/ignore"
 "~/.config/gh/config.yml" = "home/.config/gh/config.yml"
 "~/.config/starship.toml" = "home/.config/starship.toml"
